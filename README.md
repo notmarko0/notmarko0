@@ -47,10 +47,17 @@ Shell, tmux, git
 
 ![Claude Grid with Claude Code, Codex and Gemini panels, demo content](images/claude-grid.png)
 
+### Drive Mode
+
+Hands-free voice control for Claude Code, in Croatian and English. One Flic button does everything: a click starts the dictation, a second click sends the prompt, and the answer is read aloud. A hook saves a git checkpoint before every prompt, so holding the button undoes the last change, and another hook blocks pushes and deploys, since I am not looking at the screen.
+
+Shell, Lua, Python, Hammerspoon, Wispr Flow, Azure Speech, Claude Code hooks
+
+![Drive Mode: a spoken prompt, the answer read aloud and the three Flic button actions, demo content](images/drive-mode.png)
+
 ## Smaller tools
 
 - **Termini**: iPhone app for managing appointments, with all data kept on the phone. React Native, Expo, SQLite
-- **Vozi**: hands-free voice control for Claude Code, in Croatian and English. Shell
 - **Home server**: an old laptop that blocks ads, keeps encrypted backups and runs local language models. Docker, llama.cpp
 
 Some of the code is private. I am happy to walk through it.
