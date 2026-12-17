@@ -13,6 +13,16 @@ React Native, Expo, TypeScript, Supabase, Gemini API
 
 ![SelfPeak: weekly plan, home screen, live workout and watch app](images/selfpeak.png)
 
+### GlasFlow
+
+Dictation app for Mac and iPhone. On the Mac it grows out of the notch while you talk, then cleans up the text and types it where the cursor is.
+
+Swift, SwiftUI, Metal, Whisper
+
+![GlasFlow opening on Control + Space, listening, transcribing and pasting in the MacBook notch](images/glasflow.webp)
+
+![GlasFlow activity overview, demo content](images/glasflow-overview.png)
+
 ### Engage #2 hackathon
 Predicting which task an air traffic controller is working on, from recorded task lists. Team of three, 4th place overall and the best placed Croatian team.
 
@@ -29,7 +39,6 @@ Shell, tmux, git
 
 ## Smaller tools
 
-- **GlasFlow**: dictation app for Mac and iPhone that cleans up the text and types it where the cursor is. Swift, Whisper
 - **Termini**: iPhone app for managing appointments, with all data kept on the phone. React Native, Expo, SQLite
 - **Suvozač**: study planner that decides what I should work on each day and keeps track of where I stopped. Python
 - **Vozi**: hands-free voice control for Claude Code, in Croatian and English. Shell
