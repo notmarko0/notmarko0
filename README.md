@@ -55,9 +55,16 @@ Shell, Lua, Python, Hammerspoon, Wispr Flow, Azure Speech, Claude Code hooks
 
 ![Drive Mode: a spoken prompt, the answer read aloud and the three Flic button actions, demo content](images/drive-mode.png)
 
+### Termini
+
+iPhone app for booking and tracking appointments, in real use since November. All data stays on the phone, with no account and no cloud. It keeps clients, earnings and referrals in one place.
+
+React Native, Expo, TypeScript, SQLite
+
+![Termini: week overview, appointments, a client with referrals and the client list, demo content](images/termini.png)
+
 ## Smaller tools
 
-- **Termini**: iPhone app for managing appointments, with all data kept on the phone. React Native, Expo, SQLite
 - **Home server**: an old laptop that blocks ads, keeps encrypted backups and runs local language models. Docker, llama.cpp
 
 Some of the code is private. I am happy to walk through it.
