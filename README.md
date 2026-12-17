@@ -23,13 +23,15 @@ Swift, SwiftUI, Metal, Whisper
 
 ![GlasFlow activity overview, demo content](images/glasflow-overview.png)
 
-### Suvozač
+### Maestro
 
-Study system that does the preparation for me. The name is Croatian for co-driver. The evening before, a server turns lectures and past exams into a complete study unit in OneNote. In the morning the plan for the day is on my phone, and in the evening one tap per topic adjusts the next one. Running every day since October, for six courses.
+Study system that does the preparation for me. In the evening a server turns lectures and past exams into a complete study unit in OneNote. In the morning the plan for the day is on my phone, and in the evening one tap per topic adjusts the next one. Running every day since October, for six courses.
 
-Python, Claude, Microsoft Graph, Telegram, systemd
+Courses are ranked by how much study time is left per day until the next exam. The server then runs headless Claude Code on a schedule, with a limit on new units per day, and rejects answers it cannot parse. I built it with Claude Code in Claude Grid: a written spec and plan first, then subagents, with the full test suite as the gate.
 
-![One prepared study unit in OneNote: plan, explanation, notes, exam questions, problems and solutions, with example content](images/suvozac.png)
+Python, Claude Code, Microsoft Graph, Telegram, systemd
+
+![Maestro: what happens at 22:30, 07:30 and 21:00, how I built it with Claude Code and subagents, and how it runs on my server](images/maestro.png)
 
 ### Engage #2 hackathon
 Predicting which task an air traffic controller is working on, from recorded task lists. Team of three, 4th place overall and the best placed Croatian team.
