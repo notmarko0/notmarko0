@@ -11,17 +11,21 @@ React Native, Expo, TypeScript, Supabase, Gemini API
 
 [App Store](https://apps.apple.com/app/id6799457809) | [Website](https://selfpeak.fit)
 
+![SelfPeak: weekly plan, home screen, live workout and watch app](images/selfpeak.png)
+
 ### Engage #2 hackathon
 Predicting which task an air traffic controller is working on, from recorded task lists. Team of three, 4th place overall and the best placed Croatian team.
 
 Python, LightGBM, Kaggle
 
 ### Claude Grid
-Runs several Claude Code sessions side by side in one terminal window, each in its own git worktree. Works on Mac, Linux and Windows through WSL.
+Runs several Claude Code, Codex and Gemini sessions side by side in one terminal window, each in its own git worktree. Works on Mac, Linux and Windows through WSL.
 
 Shell, tmux, git
 
 [Code](https://github.com/notmarko0/claude-grid)
+
+![Claude Grid with Claude Code, Codex and Gemini panels, demo content](images/claude-grid.png)
 
 ## Smaller tools
 
